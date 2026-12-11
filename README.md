@@ -7,9 +7,10 @@ Tailwind er bygget på forhånd, så Tailwind-CDN-en trengs ikke lenger.
 
 | Fil | Hva |
 |---|---|
-| `css/styles.css` | Din egen CSS. Det er denne du redigerer. |
+| `css/styles.css` | Din egen CSS for resten av butikken. |
+| `css/sidemenu.css` | Sidemenyen og kolleksjonene. Det er denne du redigerer når du legger til eller fjerner kolleksjoner. |
 | `css/tailwind-classes.txt` | Tailwind-klassene embed-koden bruker. |
-| `css/main.css` | Inngangsfil: egen CSS først, så Tailwind (samme rekkefølge som i dag). |
+| `css/main.css` | Inngangsfil: styles.css, sidemenu.css og til slutt Tailwind. |
 | `dist/bysawr.min.css` | Ferdig fil som jsDelivr leverer. **Må committes.** |
 | `snippets/` | Det du limer inn i Payhip (CSS-felt, header og footer). |
 | `searchbar.js`, `sidemenuv17.js` | Skriptene. Tailwind leser klassene i dem. |
@@ -38,7 +39,7 @@ Ta vare på den gamle CSS-en og header-/footer-koden et sted, så du kan gå til
 
 ## Når du endrer noe
 
-1. Rediger `css/styles.css` (eller legg nye Tailwind-klasser i `css/tailwind-classes.txt`).
+1. Rediger `css/sidemenu.css` (kolleksjoner) eller `css/styles.css` (resten). Bruker du nye Tailwind-klasser i en embed-blokk, legg dem i `css/tailwind-classes.txt`: de bygges ikke automatisk lenger.
 2. `npm run build`
 3. Commit, lag ny tag (`v1.0.1`, `v1.0.2` …) og push med `--follow-tags`.
 4. Bytt versjonsnummeret i Payhip: CSS-feltet, header og footer.
@@ -66,8 +67,11 @@ gang du bytter nummer. Vil du likevel bruke `@main`, kan du tømme mellomlageret
 
   Fra nå av kan du trygt bruke `>` i `css/styles.css`. Vil du ha noen av dem tilbake,
   legg dem inn og sjekk utseendet.
-- Gamle `nth-child`-regler for sidemenyen er fjernet. `sidemenuv17.js` setter
-  `data-slug` på hvert menypunkt, og slug-reglene overstyrte dem allerede.
+- Sidemenyen har to sett regler i `css/sidemenu.css`. `nth-child`-reglene gjelder i
+  Payhip-byggeren, som ikke kjører header-koden, og følger rekkefølgen på kolleksjonene.
+  `data-slug`-reglene gjelder på butikken, der `sidemenuv17.js` merker hvert menypunkt.
+  Ny kolleksjon: legg til en slug-regel med ikon, og juster nth-child-tallene hvis
+  rekkefølgen endres.
 - Vannmerket hentes nå fra samme jsDelivr-versjon som CSS-en (`../assets/WATERMARK.webp`),
   i stedet for fra raw.githubusercontent.com, som ikke er laget for å levere filer til nettsider.
 - Bytter du navn på sidemeny-skriptet, oppdater `content` i `tailwind.config.js`.
