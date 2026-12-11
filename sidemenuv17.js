@@ -184,7 +184,15 @@
       'premade-cutouts',      // "Cutouts"
       ['graphics', ['templates', 'psds', 'renders-pngs', 'layer-styles', 'hand-packs', 'textures-backgrounds']],
       ['editing', ['preset-packs', 'mogrt-templates', 'subtitle-packs', 'sound-effects', 'green-screen', 'transitions', 'backgrounds-loops']],
-      ['animations', [['youtube', ['subscribe', 'leave-a-like']], ['twitch', ['twitch-follow']], ['kick', ['kick-follow']], 'tiktok', 'instagram', 'twitter', 'facebook']],
+      ['animations', [
+        ['youtube',   ['subscribe', 'leave-a-like', 'notification-bell']],
+        ['twitch',    ['twitch-follow', 'twitch-subscribe']],
+        ['kick',      ['kick-follow', 'kick-subscribe']],
+        ['tiktok',    ['tiktok-follow', 'tiktok-like']],
+        ['instagram', ['instagram-follow', 'instagram-like']],
+        ['twitter',   ['x-follow', 'x-like']],
+        ['facebook',  ['facebook-follow', 'facebook-like']],
+      ]],
       ['streaming', ['live-follow', 'stream-alerts-popups', 'emotes']], // "Live Now", "Stream Graphics", "Emotes"
       // Games, alphabetical
       'among-us',
