@@ -30,35 +30,7 @@ document.addEventListener("DOMContentLoaded", function() {
 });
 </script>
 
-<script>
-(function () {
-  var NEW_URL = 'https://thumbnails.bysawr.com';
-  var OLD_SLUG = 'premade-thumbnails';
-
-  // Fang klikk på Thumbnails-lenken før temaet gjør noe
-  document.addEventListener('click', function (e) {
-    var a = e.target.closest && e.target.closest('a[href*="' + OLD_SLUG + '"]');
-    if (!a) return;
-    // Ikke kapre klikk på chevron-en (utvid/kollaps)
-    if (e.target.closest('.chevron-wrapper')) return;
-
-    e.preventDefault();
-    e.stopPropagation();
-    window.location.href = NEW_URL;
-  }, true);
-
-  // Mobil-dropdown: samme sak, men på value
-  document.addEventListener('change', function (e) {
-    var sel = e.target;
-    if (!sel.classList || !sel.classList.contains('js-collection-mobile-select')) return;
-    if (sel.value.indexOf(OLD_SLUG) === -1) return;
-
-    e.preventDefault();
-    e.stopPropagation();
-    window.location.href = NEW_URL;
-  }, true);
-})();
-</script>
+<!-- Thumbnails-/Thumbnail Maker-lenkene styres nå i sidemenuv17.js (externalLinks) -->
 
 <script>
 (function () {

@@ -1,4 +1,42 @@
 (function() {
+  // ---------------------------------------------------------------
+  // Collections that only exist as links to other sites. Payhip needs
+  // a (possibly empty) collection so the item shows up in the menu;
+  // clicking it, picking it in the mobile dropdown or opening its URL
+  // sends the visitor to the address below instead.
+  // ---------------------------------------------------------------
+  const externalLinks = {
+    'premade-thumbnails': 'https://thumbnails.bysawr.com',
+    'thumbnail-maker':    'https://thumbnails.bysawr.com/maker',
+  };
+  const externalFor = href => {
+    const m = String(href || '').match(/\/collection\/([^/?#]+)/);
+    return m ? externalLinks[m[1]] : undefined;
+  };
+  // Direct visits to the collection page
+  const direct = externalFor(location.pathname);
+  if (direct) location.replace(direct);
+  // Clicks in the sidebar (not on the expand/collapse chevron)
+  document.addEventListener('click', function (e) {
+    const a = e.target.closest && e.target.closest('a[href*="/collection/"]');
+    if (!a || e.target.closest('.chevron-wrapper')) return;
+    const url = externalFor(a.getAttribute('href'));
+    if (!url) return;
+    e.preventDefault();
+    e.stopPropagation();
+    window.location.href = url;
+  }, true);
+  // Mobile collection dropdown
+  document.addEventListener('change', function (e) {
+    const sel = e.target;
+    if (!sel.classList || !sel.classList.contains('js-collection-mobile-select')) return;
+    const url = externalFor(sel.value);
+    if (!url) return;
+    e.preventDefault();
+    e.stopPropagation();
+    window.location.href = url;
+  }, true);
+
   document.addEventListener("DOMContentLoaded", function() {
     const wrapper = document.querySelector('.collection-vertical-wrapper');
     if (!wrapper) return;
@@ -141,10 +179,10 @@
     const tree = [
       'all',
       'most-popular',
-      'templates',            // "Thumbnail Templates"
-      'premade-thumbnails',   // "Premade Thumbnails"
-      'premade-cutouts',      // "Premade Cutouts"
-      ['graphics', ['psds', 'renders-pngs', 'layer-styles', 'hand-packs', 'textures-backgrounds']],
+      'premade-thumbnails',   // "Thumbnails" -> thumbnails.bysawr.com (see externalLinks)
+      'thumbnail-maker',      // "Thumbnail Maker" -> thumbnails.bysawr.com/maker
+      'premade-cutouts',      // "Cutouts"
+      ['graphics', ['templates', 'psds', 'renders-pngs', 'layer-styles', 'hand-packs', 'textures-backgrounds']],
       ['editing', ['preset-packs', 'mogrt-templates', 'subtitle-packs', 'sound-effects', 'green-screen', 'transitions', 'backgrounds-loops']],
       ['animations', [['youtube', ['subscribe', 'leave-a-like']], ['twitch', ['twitch-follow']], ['kick', ['kick-follow']], 'tiktok', 'instagram', 'twitter', 'facebook']],
       ['streaming', ['live-follow', 'stream-alerts-popups', 'emotes']], // "Live Now", "Stream Graphics", "Emotes"
@@ -240,7 +278,7 @@
 
     // Top-level items that get the bold "main category" styling
     const boldSlugs = [
-      'all', 'most-popular', 'templates', 'premade-thumbnails', 'premade-cutouts', 'graphics', 'editing',
+      'all', 'most-popular', 'premade-thumbnails', 'thumbnail-maker', 'premade-cutouts', 'graphics', 'editing',
       'animations', 'streaming', 'among-us', 'apex-legends', 'battlefield-6', 'call-of-duty',
       'counter-strike', 'false-front', 'fortnite', 'grand-theft-auto', 'marvel-rivals', 'minecraft',
       'rocket-league', 'splitgate-2', 'the-finals', 'valorant', 'collabs', 'free', 'logos',
