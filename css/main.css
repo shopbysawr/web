@@ -1,0 +1,7 @@
+/* Inngangsfil for byggingen. Rekkefølgen speiler butikken i dag:
+   egen CSS først, deretter Tailwind (som før ble lagt sist av CDN-skriptet). */
+@import "./styles.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;

@@ -1,0 +1,15 @@
+Tailwind-klasser som butikken bruker i dag (hentet fra den genererte CSS-en på forsiden,
+kolleksjonssider, produktside og blogg). Tailwind leser denne fila for å vite hva den skal bygge.
+Legger du til nye Tailwind-klasser i embed-koden på Payhip, skriv dem her og kjør `npm run build`.
+
+sr-only pointer-events-none fixed absolute relative inset-0 left-3 left-4 right-4 top-1/2 z-50
+mx-auto mb-2 mb-4 mr-2 mt-16 flex grid hidden h-12 h-4 h-5 max-h-60 w-12 w-4 w-5 w-full max-w-xl
+flex-1 flex-none -translate-y-1/2 transform grid-cols-1 flex-col items-start items-center
+justify-center justify-between gap-1 gap-2 space-x-3 space-y-1 overflow-hidden overflow-y-auto
+truncate rounded-lg rounded-md rounded-xl rounded-full border border-gray-200 bg-gray-100
+bg-gray-50 bg-white p-2 p-4 px-2 px-3 px-4 py-1 py-2 py-3 py-8 pb-0 pb-2 pl-10 pl-11 pr-12 pr-4
+text-left text-center text-base text-sm text-xs text-lg font-medium uppercase tracking-wider
+text-gray-400 text-gray-500 text-gray-900 placeholder-gray-500 transition-all transition-colors
+duration-200 hover:bg-gray-100 focus:border-blue-500 focus:bg-white focus:outline-none
+focus:ring-2 focus:ring-blue-100 group group-hover:bg-blue-100 group-hover:text-blue-600
+sm:flex sm:grid-cols-2 sm:p-8

@@ -1,0 +1,95 @@
+<!-- Fonter: bare vektene butikken bruker (før: 18 varianter via @import i CSS-en) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet">
+
+<!-- jsDelivr: CSS, sidemeny og søk hentes herfra -->
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+
+<!-- Collapsible Menu (låst til en versjon i stedet for main) -->
+<script src="https://cdn.jsdelivr.net/gh/shopbysawr/web@v1.0.0/sidemenuv17.js" defer></script>
+
+<!-- Tailwind-CDN-en er fjernet: klassene ligger nå ferdig bygget i dist/bysawr.min.css -->
+
+<link rel="preload" href="https://cdn.jsdelivr.net/gh/shopbysawr/web@v1.0.0/searchbar.js" as="script">
+
+<!-- Google Site Verification -->
+<meta name="google-site-verification" content="B_-xi-htKVFbFfDLP8ickj9j7aIGmFEcVKN78mFG15E" />
+
+<link rel="preload" href="https://cdn.jsdelivr.net/gh/bySawR/shopbysawr@main/Scroll%20Top%20and%20Search%20Bar/scroll-to-top.js" as="script">
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  const labels = document.querySelectorAll(".sale-v2-percentage-discount-label");
+
+  labels.forEach(label => {
+    // Remove any parentheses from the text
+    const cleanedText = label.textContent.replace(/[()]/g, "").trim();
+    label.textContent = cleanedText;
+  });
+});
+</script>
+
+<script>
+(function () {
+  var NEW_URL = 'https://thumbnails.bysawr.com';
+  var OLD_SLUG = 'premade-thumbnails';
+
+  // Fang klikk på Thumbnails-lenken før temaet gjør noe
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="' + OLD_SLUG + '"]');
+    if (!a) return;
+    // Ikke kapre klikk på chevron-en (utvid/kollaps)
+    if (e.target.closest('.chevron-wrapper')) return;
+
+    e.preventDefault();
+    e.stopPropagation();
+    window.location.href = NEW_URL;
+  }, true);
+
+  // Mobil-dropdown: samme sak, men på value
+  document.addEventListener('change', function (e) {
+    var sel = e.target;
+    if (!sel.classList || !sel.classList.contains('js-collection-mobile-select')) return;
+    if (sel.value.indexOf(OLD_SLUG) === -1) return;
+
+    e.preventDefault();
+    e.stopPropagation();
+    window.location.href = NEW_URL;
+  }, true);
+})();
+</script>
+
+<script>
+(function () {
+  function enhanceMW4Bundle() {
+    const section = document.querySelector("#content-section-QyBb5Qa4zD");
+    if (!section) return;
+
+    const title = section.querySelector(".pricing-plan-name");
+    const price = section.querySelector(".pricing-plan-price");
+    const buttonText = section.querySelector(".js-builder-signup-button-text");
+
+    if (title) {
+      title.textContent = "All 17 Weapon Packs";
+    }
+
+    if (buttonText) {
+      buttonText.textContent = "Get All 17 Packs";
+    }
+
+    if (price && !price.querySelector(".bundle-saving")) {
+      const saving = document.createElement("span");
+      saving.className = "bundle-saving";
+      saving.textContent = "Save $17.84";
+      price.appendChild(saving);
+    }
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", enhanceMW4Bundle);
+  } else {
+    enhanceMW4Bundle();
+  }
+})();
+</script>

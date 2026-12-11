@@ -1,0 +1,152 @@
+<!-- Search Functionality (låst til en versjon i stedet for main) -->
+<script src="https://cdn.jsdelivr.net/gh/shopbysawr/web@v1.0.0/searchbar.js"></script>
+
+<!-- Iconify (defer is fine) -->
+<script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js" defer></script>
+
+<!-- Scroll to Top Script -->
+<script src="https://cdn.jsdelivr.net/gh/bySawR/shopbysawr@main/Scroll%20Top%20and%20Search%20Bar/scroll-to-top.js" defer></script>
+
+<script>
+// Skjuler deaktiverte pagineringsknapper. Behold denne: CSS-regelen
+// «ul > li.disabled» har aldri virket, fordi Payhip gjør om «>» til «&gt;».
+document.querySelectorAll('li.disabled').forEach(el => el.remove());
+</script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  const couponSection = document.querySelector('.coupon-section[data-section="coupon-section"]');
+
+  if (couponSection) {
+    // Force the main coupon section to display
+    couponSection.classList.add('active-section');
+    couponSection.style.setProperty('display', 'block', 'important');
+
+    // Ensure the standard-wrapper (input + add button) is visible
+    const standardWrapper = couponSection.querySelector('.standard-wrapper');
+    if (standardWrapper) {
+      standardWrapper.style.setProperty('display', 'block', 'important');
+    }
+
+    // Hide the applied-wrapper just in case
+    const appliedWrapper = couponSection.querySelector('.coupon-applied-wrapper');
+    if (appliedWrapper) {
+      appliedWrapper.style.setProperty('display', 'none', 'important');
+    }
+  }
+});
+</script>
+
+<script>
+(function () {
+  const BUNDLE_CONFIG = {
+    productPath: "/b/mw4-beta-weapons-screenshot-pack",
+    price: "$49.99",
+    originalValue: ""
+  };
+
+  function addBundlePrice() {
+    /*
+     * Finn bare kortet for bundlen, i stedet for å gå gjennom
+     * alle produktkortene på siden hver gang.
+     */
+    const links = document.querySelectorAll(
+      '.grid-item.js-grid-item .grid-item-link[href*="' +
+        BUNDLE_CONFIG.productPath + '"]'
+    );
+
+    links.forEach(function (productLink) {
+      let productPath;
+
+      try {
+        productPath = new URL(productLink.href, window.location.origin).pathname;
+      } catch (error) {
+        return;
+      }
+
+      if (productPath !== BUNDLE_CONFIG.productPath) return;
+
+      const card = productLink.closest(".grid-item.js-grid-item");
+      const priceContainer = card && card.querySelector(".price-details-wrapper-outer");
+      if (!priceContainer) return;
+
+      /*
+       * Ikke legg til prisen flere ganger.
+       */
+      if (priceContainer.querySelector(".js-custom-bundle-price")) return;
+
+      /*
+       * Beholder Payhips eksisterende klasser,
+       * slik at prisen matcher de andre kortene.
+       */
+      const separator = document.createElement("div");
+      separator.className =
+        "name-price-separator " +
+        "custom-style-color-image-overlay-text-as-background";
+
+      const priceWrapper = document.createElement("div");
+      priceWrapper.className =
+        "price-wrapper " +
+        "font-section-collection-productPrice " +
+        "custom-style-color-text-regular " +
+        "inherit-color " +
+        "js-custom-bundle-price";
+
+      const currentPrice = document.createElement("div");
+      currentPrice.className =
+        "price " +
+        "builder-pointer-events-none-in-color-tweaks-manager";
+      currentPrice.textContent = BUNDLE_CONFIG.price;
+
+      priceWrapper.appendChild(currentPrice);
+
+      /*
+       * Vis bundle-verdien som gjennomstreket pris.
+       */
+      if (BUNDLE_CONFIG.originalValue) {
+        const originalPrice = document.createElement("div");
+        originalPrice.className =
+          "price-before-sale " +
+          "builder-pointer-events-none-in-color-tweaks-manager";
+        originalPrice.textContent = BUNDLE_CONFIG.originalValue;
+        priceWrapper.appendChild(originalPrice);
+      }
+
+      priceContainer.appendChild(separator);
+      priceContainer.appendChild(priceWrapper);
+
+      priceContainer.setAttribute(
+        "aria-label",
+        "Bundle price " + BUNDLE_CONFIG.price + ", value " + BUNDLE_CONFIG.originalValue
+      );
+    });
+  }
+
+  function startBundlePriceScript() {
+    addBundlePrice();
+
+    /*
+     * Kolleksjonen oppdateres dynamisk ved søk, kategoribytte og paginering.
+     * Endringer samles og sjekkes høyst én gang per skjermbilde,
+     * i stedet for én gang per endring i siden.
+     */
+    let queued = false;
+    const observer = new MutationObserver(function () {
+      if (queued) return;
+      queued = true;
+      requestAnimationFrame(function () {
+        queued = false;
+        addBundlePrice();
+      });
+    });
+
+    observer.observe(document.body, { childList: true, subtree: true });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", startBundlePriceScript);
+  } else {
+    startBundlePriceScript();
+  }
+})();
+</script>
