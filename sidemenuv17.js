@@ -141,22 +141,16 @@
     const tree = [
       'all',
       'most-popular',
-      'templates',
-      'premade',
-      'premade-thumbnails',
-      'premade-cutouts',
-      ['graphics', ['psds', 'renders-pngs', 'layer-styles', 'hand-packs', 'killcam-overlays', 'textures-backgrounds']],
-      ['editing', ['preset-packs', 'subtitle-packs', 'sound-effects', 'green-screen', 'transitions', 'backgrounds-loops']],
-      ['animations', [['youtube', ['subscribe', 'leave-a-like']], 'twitch', 'kick', 'tiktok', 'instagram', 'twitter', 'facebook', 'snapchat', 'threads', 'mogrt-templates', 'animation-bundles']],
-      ['streaming', ['stream-alerts-popups', 'live-follow', 'emotes']],
-      'minecraft',
-      'counter-strike',
-      'grand-theft-auto',
-      'valorant',
+      'templates',            // "Thumbnail Templates"
+      'premade-thumbnails',   // "Premade Thumbnails"
+      'premade-cutouts',      // "Premade Cutouts"
+      ['graphics', ['psds', 'renders-pngs', 'layer-styles', 'hand-packs', 'textures-backgrounds']],
+      ['editing', ['preset-packs', 'mogrt-templates', 'subtitle-packs', 'sound-effects', 'green-screen', 'transitions', 'backgrounds-loops']],
+      ['animations', [['youtube', ['subscribe', 'leave-a-like']], ['twitch', ['twitch-follow']], ['kick', ['kick-follow']], 'tiktok', 'instagram', 'twitter', 'facebook']],
+      ['streaming', ['live-follow', 'stream-alerts-popups', 'emotes']], // "Live Now", "Stream Graphics", "Emotes"
+      // Games, alphabetical
       'among-us',
       'apex-legends',
-      'fortnite',
-      'rocket-league',
       'battlefield-6',
       ['call-of-duty', [
         // Weapon categories always follow the same order:
@@ -215,13 +209,20 @@
         'cod-bundles',
         'hmw',
       ]],
+      'counter-strike',
       'false-front',
-      'free',
-      'logos',
+      'fortnite',
+      'grand-theft-auto',
       'marvel-rivals',
-      'collabs',
+      'minecraft',
+      'rocket-league',
       'splitgate-2',
       'the-finals',
+      'valorant',
+      // Other
+      'collabs',
+      'free',
+      'logos',
     ];
 
     // Short prefixes -> the game they belong to, for auto-nesting of
@@ -239,11 +240,10 @@
 
     // Top-level items that get the bold "main category" styling
     const boldSlugs = [
-      'all', 'most-popular', 'templates', 'premade', 'premade-thumbnails', 'premade-cutouts', 'graphics', 'editing',
-      'animations', 'streaming', 'minecraft', 'counter-strike', 'grand-theft-auto',
-      'valorant', 'among-us', 'apex-legends', 'fortnite', 'rocket-league',
-      'battlefield-6', 'call-of-duty', 'false-front', 'free', 'logos',
-      'marvel-rivals', 'collabs', 'splitgate-2', 'the-finals',
+      'all', 'most-popular', 'templates', 'premade-thumbnails', 'premade-cutouts', 'graphics', 'editing',
+      'animations', 'streaming', 'among-us', 'apex-legends', 'battlefield-6', 'call-of-duty',
+      'counter-strike', 'false-front', 'fortnite', 'grand-theft-auto', 'marvel-rivals', 'minecraft',
+      'rocket-league', 'splitgate-2', 'the-finals', 'valorant', 'collabs', 'free', 'logos',
     ];
 
     // ---- Flatten the tree into lookup maps ----
