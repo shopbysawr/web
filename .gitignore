@@ -1,2 +1,5 @@
 node_modules/
 .claude/settings.local.json
+.DS_Store
+# Mellomfil fra byggingen; bare bysawr.min.css brukes av butikken
+dist/bysawr.css

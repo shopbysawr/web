@@ -1,6 +1,6 @@
 # Collections for våpenkategorier (Payhip)
 
-Alle collections under er laget i Payhip. Visningsnavnet er kort, for eksempel «Sniper Rifles», mens URL-en (slug) bestemmer hvor den havner i menyen (sidemenuv16.js).
+Alle collections under er laget i Payhip. Visningsnavnet er kort, for eksempel «Sniper Rifles», mens URL-en (slug) bestemmer hvor den havner i menyen (sidemenuv17.js).
 
 ## Fast rekkefølge per spill
 
