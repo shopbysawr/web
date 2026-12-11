@@ -142,11 +142,13 @@
       'all',
       'most-popular',
       'templates',
-      ['premade', ['premade-thumbnails', 'premade-cutouts', 'emotes', 'mascot-logos']],
-      ['graphics', ['psds', 'renders-pngs', 'layer-styles', 'hand-packs']],
-      ['editing', ['preset-packs', 'subtitle-packs', 'sound-effects', 'green-screen', 'transitions']],
-      ['animations', [['youtube', ['subscribe', 'leave-a-like']], 'twitch', 'kick', 'tiktok', 'instagram', 'twitter', 'facebook', 'snapchat', 'threads', 'animation-bundles']],
-      ['streaming', ['stream-alerts-popups', 'live-follow']],
+      'premade',
+      'premade-thumbnails',
+      'premade-cutouts',
+      ['graphics', ['psds', 'renders-pngs', 'layer-styles', 'hand-packs', 'killcam-overlays', 'textures-backgrounds']],
+      ['editing', ['preset-packs', 'subtitle-packs', 'sound-effects', 'green-screen', 'transitions', 'backgrounds-loops']],
+      ['animations', [['youtube', ['subscribe', 'leave-a-like']], 'twitch', 'kick', 'tiktok', 'instagram', 'twitter', 'facebook', 'snapchat', 'threads', 'mogrt-templates', 'animation-bundles']],
+      ['streaming', ['stream-alerts-popups', 'live-follow', 'emotes']],
       'minecraft',
       'counter-strike',
       'grand-theft-auto',
@@ -237,7 +239,7 @@
 
     // Top-level items that get the bold "main category" styling
     const boldSlugs = [
-      'all', 'most-popular', 'templates', 'premade', 'graphics', 'editing',
+      'all', 'most-popular', 'templates', 'premade', 'premade-thumbnails', 'premade-cutouts', 'graphics', 'editing',
       'animations', 'streaming', 'minecraft', 'counter-strike', 'grand-theft-auto',
       'valorant', 'among-us', 'apex-legends', 'fortnite', 'rocket-league',
       'battlefield-6', 'call-of-duty', 'false-front', 'free', 'logos',
