@@ -145,7 +145,8 @@
       ['premade', ['premade-thumbnails', 'premade-cutouts', 'emotes', 'mascot-logos']],
       ['graphics', ['psds', 'renders-pngs', 'layer-styles', 'hand-packs']],
       ['editing', ['preset-packs', 'subtitle-packs', 'sound-effects', 'green-screen', 'transitions']],
-      ['animations', ['youtube', 'twitch', 'kick', 'tiktok', 'instagram', 'twitter', 'facebook', 'snapchat', 'threads', 'animation-bundles']],
+      ['animations', [['youtube', ['subscribe', 'leave-a-like']], 'twitch', 'kick', 'tiktok', 'instagram', 'twitter', 'facebook', 'snapchat', 'threads', 'animation-bundles']],
+      ['streaming', ['stream-alerts-popups', 'live-follow']],
       'minecraft',
       'counter-strike',
       'grand-theft-auto',
@@ -237,7 +238,7 @@
     // Top-level items that get the bold "main category" styling
     const boldSlugs = [
       'all', 'most-popular', 'templates', 'premade', 'graphics', 'editing',
-      'animations', 'minecraft', 'counter-strike', 'grand-theft-auto',
+      'animations', 'streaming', 'minecraft', 'counter-strike', 'grand-theft-auto',
       'valorant', 'among-us', 'apex-legends', 'fortnite', 'rocket-league',
       'battlefield-6', 'call-of-duty', 'false-front', 'free', 'logos',
       'marvel-rivals', 'collabs', 'splitgate-2', 'the-finals',
