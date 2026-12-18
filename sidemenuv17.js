@@ -261,6 +261,9 @@
       'grand-theft-auto',
       'marvel-rivals',
       'minecraft',
+      ['roblox', [
+        ['roblox-laststrike', ['roblox-laststrike-dsr50', 'roblox-laststrike-ballista', 'roblox-laststrike-barrett-50cal', 'roblox-laststrike-l96a1', 'roblox-laststrike-intervention']], // "Last Strike"
+      ]],
       'rocket-league',
       'splitgate-2',
       'the-finals',
@@ -289,7 +292,7 @@
       'all', 'most-popular', 'premade-thumbnails', 'thumbnail-maker', 'premade-cutouts', 'graphics', 'editing',
       'animations', 'streaming', 'among-us', 'apex-legends', 'battlefield-6', 'call-of-duty',
       'counter-strike', 'false-front', 'fortnite', 'grand-theft-auto', 'marvel-rivals', 'minecraft',
-      'rocket-league', 'splitgate-2', 'the-finals', 'valorant', 'collabs', 'free', 'logos',
+      'roblox', 'rocket-league', 'splitgate-2', 'the-finals', 'valorant', 'collabs', 'free', 'logos',
     ];
 
     // ---- Flatten the tree into lookup maps ----
