@@ -18,6 +18,7 @@ låst til en versjon (tag), for eksempel `@v1.0.6`.
 | `assets/cod/` | Bildene til spillsidene (BO2 Map Selector, MW3/BO1 Class Generator, BO2 Thumbnail Concept). Se README-fila der. |
 | `snippets/` | Det som ligger i Payhip: CSS-feltet, header og footer. |
 | `docs/collections.md` | Oversikt over våpenkolleksjonene og fast rekkefølge per spill. |
+| `.claude/skills/bysawr-payhip/` | Skill for Claude: slik lages produkter, kolleksjoner og nye versjoner i Payhip. |
 | `scripts/`, `tailwind.config.js`, `package.json` | Byggingen. |
 
 ## Når du endrer noe
