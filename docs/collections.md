@@ -35,6 +35,12 @@ En kategori lages bare når spillet har minst to produkter i den.
 | CoD 4 | cod4-sniper-rifles — 28 (m40a3 — 14, r700 — 8) |
 | Zombies | blundergat («Wonder Weapons») — 12, med ray-gun, thundergun og wunderwaffe under |
 
+## Valorant
+
+Én kolleksjon per våpen, også når den er tom. Sluggen er `valorant-<våpen>`, og visningsnavnet er bare våpenet (for eksempel «Vandal»). Rekkefølgen i menyen er rifler, SMG-er, hagler, LMG-er, snikskyttervåpen, sidevåpen og Melee:
+
+valorant-vandal, valorant-phantom, valorant-bulldog, valorant-guardian, valorant-warden, valorant-spectre, valorant-stinger, valorant-bucky, valorant-judge, valorant-ares, valorant-odin, valorant-marshal, valorant-outlaw, valorant-operator, valorant-classic, valorant-shorty, valorant-frenzy, valorant-ghost, valorant-bandit, valorant-sheriff, valorant-melee
+
 ## Ikke laget (bare ett produkt)
 
 MP5K (BO1), KSG og M1911 (BO2), FTAC Recon (MWII), SDK 9mm (WW2).

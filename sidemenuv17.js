@@ -267,7 +267,8 @@
       'rocket-league',
       'splitgate-2',
       'the-finals',
-      'valorant',
+      // Valorant: one collection per weapon. Rifles, SMGs, Shotguns, LMGs, Sniper Rifles, Sidearms, Melee.
+      ['valorant', ['valorant-vandal', 'valorant-phantom', 'valorant-bulldog', 'valorant-guardian', 'valorant-warden', 'valorant-spectre', 'valorant-stinger', 'valorant-bucky', 'valorant-judge', 'valorant-ares', 'valorant-odin', 'valorant-marshal', 'valorant-outlaw', 'valorant-operator', 'valorant-classic', 'valorant-shorty', 'valorant-frenzy', 'valorant-ghost', 'valorant-bandit', 'valorant-sheriff', 'valorant-melee']],
       // Other
       'collabs',
       'free',
