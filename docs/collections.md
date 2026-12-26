@@ -39,7 +39,7 @@ En kategori lages bare når spillet har minst to produkter i den.
 
 Én kolleksjon per våpen. Sluggen er `counter-strike-<våpen>`, og visningsnavnet er bare våpenet (for eksempel «AK-47»). Rekkefølgen i menyen er rifler, SMG-er og snikskyttervåpen:
 
-counter-strike-ak-47, counter-strike-m4a4, counter-strike-m4a1-s, counter-strike-aug, counter-strike-famas, counter-strike-galil-ar, counter-strike-sg-553, counter-strike-mac-10, counter-strike-mp5-sd, counter-strike-awp, counter-strike-ssg-08, counter-strike-scar-20, counter-strike-g3sg1
+counter-strike-ak-47, counter-strike-m4a4, counter-strike-m4a1-s, counter-strike-aug, counter-strike-famas, counter-strike-galil-ar, counter-strike-sg-553, counter-strike-mac-10, counter-strike-mp5-sd, counter-strike-mp7, counter-strike-awp, counter-strike-ssg-08, counter-strike-scar-20, counter-strike-g3sg1
 
 ## Valorant
 
