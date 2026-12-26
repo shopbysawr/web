@@ -35,6 +35,12 @@ En kategori lages bare når spillet har minst to produkter i den.
 | CoD 4 | cod4-sniper-rifles — 28 (m40a3 — 14, r700 — 8) |
 | Zombies | blundergat («Wonder Weapons») — 12, med ray-gun, thundergun og wunderwaffe under |
 
+## Counter Strike
+
+Én kolleksjon per våpen. Sluggen er `counter-strike-<våpen>`, og visningsnavnet er bare våpenet (for eksempel «AK-47»). Rekkefølgen i menyen er rifler og så snikskyttervåpen:
+
+counter-strike-ak-47, counter-strike-m4a4, counter-strike-m4a1-s, counter-strike-awp
+
 ## Valorant
 
 Én kolleksjon per våpen, også når den er tom. Sluggen er `valorant-<våpen>`, og visningsnavnet er bare våpenet (for eksempel «Vandal»). Rekkefølgen i menyen er rifler, SMG-er, hagler, LMG-er, snikskyttervåpen, sidevåpen og Melee:

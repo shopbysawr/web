@@ -255,7 +255,8 @@
         'cod-bundles',
         'hmw',
       ]],
-      'counter-strike',
+      // Counter Strike: one collection per weapon. Rifles, Sniper Rifles.
+      ['counter-strike', ['counter-strike-ak-47', 'counter-strike-m4a4', 'counter-strike-m4a1-s', 'counter-strike-awp']],
       'false-front',
       'fortnite',
       'grand-theft-auto',
