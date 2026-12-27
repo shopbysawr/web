@@ -227,8 +227,12 @@
           ['ghosts-sniper-rifles', ['usr', 'lynx', 'l115', 'ghosts-vks']],
         ]],
         ['black-ops-2', [                                                              // 2012
-          'bo2-assault-rifles', 'bo2-smgs',
-          ['bo2-sniper-rifles', ['svu-as', 'dsr50', 'ballista', 'xpr-50', 'bo2-barrett-m82a1', 'bo2-storm-psr']],
+          ['bo2-assault-rifles', ['bo2-an-94', 'bo2-fal-osw', 'bo2-m27', 'bo2-m8a1', 'bo2-mtar', 'bo2-scar-h', 'bo2-smr', 'bo2-swat-556', 'bo2-type-25', 'bo2-fal', 'bo2-galil', 'bo2-m16']],
+          ['bo2-smgs', ['bo2-chicom-cqb', 'bo2-mp7', 'bo2-msmc', 'bo2-pdw-57', 'bo2-peacekeeper', 'bo2-skorpion-evo', 'bo2-vector-k10', 'bo2-ak-74u', 'bo2-mp5']],
+          ['bo2-shotguns', ['bo2-ksg', 'bo2-m1216', 'bo2-remington-870-mcs', 'bo2-s12', 'bo2-olympia']],
+          ['bo2-lmgs', ['bo2-hamr', 'bo2-lsat', 'bo2-mk-48']],
+          ['bo2-sniper-rifles', ['svu-as', 'dsr50', 'ballista', 'xpr-50', 'bo2-barrett-50cal', 'bo2-barrett-m82a1', 'bo2-storm-psr']],
+          ['bo2-secondaries', ['bo2-b23r', 'bo2-executioner', 'bo2-five-seven', 'bo2-kap-40', 'bo2-tac-45']],
         ]],
         ['modern-warfare-3', [                                                         // 2011
           ['mw3-sniper-rifles', ['barrett-50cal-mw3', 'l118a', 'as50', 'rsass', 'dragunov', 'msr']],

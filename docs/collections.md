@@ -27,7 +27,7 @@ En kategori lages bare når spillet har minst to produkter i den.
 | BO3 | bo3-sniper-rifles — 20 (SVG, Locus, Drakon, P-06, Dragoon, RSA Interdiction, DBSR-50) |
 | AW | aw-sniper-rifles — 17 (SVO, MORS, Lynx, Lever Action) |
 | Ghosts | ghosts-assault-rifles — 2 (Maverick-A2), ghosts-sniper-rifles — 26 (USR, Lynx, L115, VKS), l115 — 6 |
-| BO2 | bo2-assault-rifles — 3 (AN-94, SCAR-H), bo2-smgs — 3 (Peacekeeper, MP7, MSMC), bo2-sniper-rifles — 212 |
+| BO2 | bo2-assault-rifles, bo2-smgs, bo2-shotguns, bo2-lmgs, bo2-sniper-rifles, bo2-secondaries. Én kolleksjon per våpen under hver type, `bo2-<våpen>` (DSR50, Ballista og SVU-AS bruker de eldre sluggene). AK-47, M14, M1911, Python, Thompson, Browning HP, RPD og Uzi har få pakker og ligger bare i typen |
 | MW3 | mw3-sniper-rifles — 56 |
 | BO1 | bo1-assault-rifles — 8, bo1-sniper-rifles — 26 |
 | MW2 | mw2-assault-rifles — 4, mw2-sniper-rifles — 127, mw2-secondaries — 6, mw2-misc — 3 |
@@ -57,7 +57,7 @@ valorant-vandal, valorant-phantom, valorant-bulldog, valorant-guardian, valorant
 
 ## Ikke laget (bare ett produkt)
 
-MP5K (BO1), KSG og M1911 (BO2), FTAC Recon (MWII), SDK 9mm (WW2).
+MP5K (BO1), FTAC Recon (MWII), SDK 9mm (WW2).
 
 ## Verdt å sjekke
 
