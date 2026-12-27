@@ -37,9 +37,16 @@ En kategori lages bare når spillet har minst to produkter i den.
 
 ## Counter Strike
 
-Én kolleksjon per våpen. Sluggen er `counter-strike-<våpen>`, og visningsnavnet er bare våpenet (for eksempel «AK-47»). Rekkefølgen i menyen er rifler, SMG-er, hagler, maskingevær, snikskyttervåpen, pistoler og Zeus:
+Våpnene er delt i samme typer som i spillet. Hver type er en egen kolleksjon med alle pakkene for våpnene i den, og hvert våpen har en kolleksjon under. Sluggen er `counter-strike-<type>` eller `counter-strike-<våpen>`. Visningsnavnet er kort, for eksempel «Pistols» og «Glock-18». Zeus x27 ligger rett under Counter Strike.
 
-counter-strike-ak-47, counter-strike-m4a4, counter-strike-m4a1-s, counter-strike-aug, counter-strike-famas, counter-strike-galil-ar, counter-strike-sg-553, counter-strike-mac-10, counter-strike-mp5-sd, counter-strike-mp7, counter-strike-mp9, counter-strike-ump-45, counter-strike-p90, counter-strike-pp-bizon, counter-strike-nova, counter-strike-xm1014, counter-strike-mag-7, counter-strike-sawed-off, counter-strike-m249, counter-strike-negev, counter-strike-awp, counter-strike-ssg-08, counter-strike-scar-20, counter-strike-g3sg1, counter-strike-glock-18, counter-strike-usp-s, counter-strike-p2000, counter-strike-p250, counter-strike-five-seven, counter-strike-tec-9, counter-strike-cz75-auto, counter-strike-dual-berettas, counter-strike-desert-eagle, counter-strike-r8-revolver, counter-strike-zeus-x27
+| Type | Våpen |
+|---|---|
+| counter-strike-pistols | counter-strike-glock-18, counter-strike-usp-s, counter-strike-p2000, counter-strike-p250, counter-strike-five-seven, counter-strike-tec-9, counter-strike-cz75-auto, counter-strike-dual-berettas, counter-strike-desert-eagle, counter-strike-r8-revolver |
+| counter-strike-smgs | counter-strike-mac-10, counter-strike-mp9, counter-strike-mp7, counter-strike-mp5-sd, counter-strike-ump-45, counter-strike-p90, counter-strike-pp-bizon |
+| counter-strike-rifles | counter-strike-ak-47, counter-strike-m4a4, counter-strike-m4a1-s, counter-strike-galil-ar, counter-strike-famas, counter-strike-aug, counter-strike-sg-553 |
+| counter-strike-sniper-rifles | counter-strike-awp, counter-strike-ssg-08, counter-strike-scar-20, counter-strike-g3sg1 |
+| counter-strike-shotguns | counter-strike-nova, counter-strike-xm1014, counter-strike-mag-7, counter-strike-sawed-off |
+| counter-strike-machine-guns | counter-strike-m249, counter-strike-negev |
 
 ## Valorant
 
