@@ -37,7 +37,7 @@ En kategori lages bare når spillet har minst to produkter i den.
 
 ## Counter Strike
 
-Våpnene er delt i samme typer som i spillet. Hver type er en egen kolleksjon med alle pakkene for våpnene i den, og hvert våpen har en kolleksjon under. Sluggen er `counter-strike-<type>` eller `counter-strike-<våpen>`. Visningsnavnet er kort, for eksempel «Pistols» og «Glock-18». Zeus x27 ligger rett under Counter Strike.
+Våpnene er delt i samme typer som i spillet. Hver type er en egen kolleksjon med alle pakkene for våpnene i den, og hvert våpen har en kolleksjon under. Sluggen er `counter-strike-<type>` eller `counter-strike-<våpen>`. Visningsnavnet er kort, for eksempel «Pistols» og «Glock-18». «Other» har Zeus x27 og alt som ikke er våpen: logopakken, kartpakken og CS:GO Items-pakkene.
 
 | Type | Våpen |
 |---|---|
@@ -47,6 +47,7 @@ Våpnene er delt i samme typer som i spillet. Hver type er en egen kolleksjon me
 | counter-strike-sniper-rifles | counter-strike-awp, counter-strike-ssg-08, counter-strike-scar-20, counter-strike-g3sg1 |
 | counter-strike-shotguns | counter-strike-nova, counter-strike-xm1014, counter-strike-mag-7, counter-strike-sawed-off |
 | counter-strike-machine-guns | counter-strike-m249, counter-strike-negev |
+| counter-strike-other | counter-strike-zeus-x27 |
 
 ## Valorant
 

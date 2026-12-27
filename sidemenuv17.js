@@ -263,7 +263,7 @@
         ['counter-strike-sniper-rifles', ['counter-strike-awp', 'counter-strike-ssg-08', 'counter-strike-scar-20', 'counter-strike-g3sg1']],
         ['counter-strike-shotguns', ['counter-strike-nova', 'counter-strike-xm1014', 'counter-strike-mag-7', 'counter-strike-sawed-off']],
         ['counter-strike-machine-guns', ['counter-strike-m249', 'counter-strike-negev']],
-        'counter-strike-zeus-x27',
+        ['counter-strike-other', ['counter-strike-zeus-x27']], // Zeus, logos, maps, item packs
       ]],
       'false-front',
       'fortnite',
