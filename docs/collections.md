@@ -35,6 +35,20 @@ En kategori lages bare når spillet har minst to produkter i den.
 | CoD 4 | cod4-sniper-rifles — 28 (m40a3 — 14, r700 — 8) |
 | Zombies | blundergat («Wonder Weapons») — 12, med ray-gun, thundergun og wunderwaffe under |
 
+## Apex Legends
+
+Våpnene er delt i typer. Hver type er en egen kolleksjon med alle pakkene for våpnene i den, og hvert våpen har en kolleksjon under. Sluggen er `apex-legends-<type>` eller `apex-legends-<våpen>`. Visningsnavnet er kort, for eksempel «SMGs» og «R-99».
+
+| Type | Våpen |
+|---|---|
+| apex-legends-assault-rifles | apex-legends-r-301, apex-legends-flatline, apex-legends-havoc, apex-legends-hemlok, apex-legends-nemesis |
+| apex-legends-smgs | apex-legends-r-99, apex-legends-car-smg, apex-legends-alternator, apex-legends-prowler, apex-legends-volt |
+| apex-legends-shotguns | apex-legends-peacekeeper, apex-legends-mastiff, apex-legends-eva-8, apex-legends-mozambique |
+| apex-legends-lmgs | apex-legends-spitfire, apex-legends-devotion, apex-legends-l-star, apex-legends-rampage |
+| apex-legends-marksman-rifles | apex-legends-g7-scout, apex-legends-30-30-repeater, apex-legends-triple-take, apex-legends-bocek-bow |
+| apex-legends-sniper-rifles | apex-legends-kraber, apex-legends-sentinel, apex-legends-longbow, apex-legends-charge-rifle |
+| apex-legends-pistols | apex-legends-wingman, apex-legends-re-45, apex-legends-p2020 |
+
 ## Counter Strike
 
 Våpnene er delt i samme typer som i spillet. Hver type er en egen kolleksjon med alle pakkene for våpnene i den, og hvert våpen har en kolleksjon under. Sluggen er `counter-strike-<type>` eller `counter-strike-<våpen>`. Visningsnavnet er kort, for eksempel «Pistols» og «Glock-18». «Other» har Zeus x27 og alt som ikke er våpen: logopakken, kartpakken og CS:GO Items-pakkene.

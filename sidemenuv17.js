@@ -196,7 +196,16 @@
       ['streaming', ['live-follow', 'stream-alerts-popups', 'emotes']], // "Live Now", "Stream Graphics", "Emotes"
       // Games, alphabetical
       'among-us',
-      'apex-legends',
+      // Apex Legends: weapon types as in the game, one collection per weapon under each.
+      ['apex-legends', [
+        ['apex-legends-assault-rifles', ['apex-legends-r-301', 'apex-legends-flatline', 'apex-legends-havoc', 'apex-legends-hemlok', 'apex-legends-nemesis']],
+        ['apex-legends-smgs', ['apex-legends-r-99', 'apex-legends-car-smg', 'apex-legends-alternator', 'apex-legends-prowler', 'apex-legends-volt']],
+        ['apex-legends-shotguns', ['apex-legends-peacekeeper', 'apex-legends-mastiff', 'apex-legends-eva-8', 'apex-legends-mozambique']],
+        ['apex-legends-lmgs', ['apex-legends-spitfire', 'apex-legends-devotion', 'apex-legends-l-star', 'apex-legends-rampage']],
+        ['apex-legends-marksman-rifles', ['apex-legends-g7-scout', 'apex-legends-30-30-repeater', 'apex-legends-triple-take', 'apex-legends-bocek-bow']],
+        ['apex-legends-sniper-rifles', ['apex-legends-kraber', 'apex-legends-sentinel', 'apex-legends-longbow', 'apex-legends-charge-rifle']],
+        ['apex-legends-pistols', ['apex-legends-wingman', 'apex-legends-re-45', 'apex-legends-p2020']],
+      ]],
       'battlefield-6',
       ['call-of-duty', [
         // Weapon categories always follow the same order:
