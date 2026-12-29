@@ -9,9 +9,9 @@ Butikken er **shop.bysawr.com** og kjører på Payhip. Utseende og sidemeny komm
 repoet **github.com/shopbysawr/web**, lokalt i `~/Downloads/03 Kode/SawR/web`. Filene
 lastes inn i butikken via jsDelivr, låst til en versjons-tag (`@v1.0.8` osv.).
 
-Skillen `shopbysawr` har produktkatalog, salgstall og merkevarestemme. Bruk den sammen
-med denne når du skriver tekst. Der de to er uenige, gjelder denne skillen, fordi den
-bygger på brukerens nyere valg (for eksempel ingen årstall i produktnavn).
+Skillen `shopbysawr` har produktkatalog, målgruppe, salgstall og merkevarestemme. Bruk den
+sammen med denne når du skriver tekst. Reglene for navn, slug, beskrivelse og SEO-tekst
+står bare her.
 
 Alt i Payhip gjøres i brukerens egen Chrome med Claude in Chrome. Brukeren er allerede
 logget inn. Les `references/payhip-nettleser.md` før du begynner. Den beskriver feltnavn,
@@ -42,6 +42,7 @@ knapper og fellene som kostet mest tid sist.
 - **Ikke årstall** i navnet. Brukeren har tatt bort «(2026)» fra alle navn.
 - Spillprodukter følger katalogmønsteret: `[Spill] [Våpen] [Camo] [Type] [nr]`, for
   eksempel `BO7 Maps Screenshot Pack` og `VS Recon Gold Premade Cutout 07`.
+- Maler og motion-filer kan ha filtypen til slutt: `(PSD)` eller `(.mogrt)`.
 - **Samme navn som et eldre produkt?** Legg til ` 02` i det nye navnet (eller neste
   ledige tall). Søk etter navnet i `/products` før du lagrer.
 
@@ -74,6 +75,8 @@ included», «Works with» eller lister under. Det har brukeren valgt bort.
 - **SEO-tekst** (`seo_description`): maks 160 tegn. Ta med produktnavn,
   bakgrunn/format og to–tre programmer. For eksempel:
   `Animated YouTube Subscribe Button Animation with a transparent background. Drag and drop into Premiere Pro, DaVinci Resolve or OBS. No editing needed.`
+- **Søkeord** som tas med der de passer naturlig: spillnavn, våpennavn, content creator,
+  thumbnail, YouTube, Photoshop, Premiere Pro, gaming, template, pack, overlay, download.
 
 ## Pris (slik det er satt til nå)
 
