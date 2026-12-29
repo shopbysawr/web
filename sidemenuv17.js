@@ -251,9 +251,13 @@
           ['bo1-sniper-rifles', ['dragunov-bo1', 'wa2000-bo1', 'l96a1', 'psg-1']],
         ]],
         ['modern-warfare-2', [                                                         // 2009
-          'mw2-assault-rifles',
+          ['mw2-assault-rifles', ['mw2-acr', 'mw2-ak-47', 'mw2-f2000', 'mw2-fal', 'mw2-famas', 'mw2-m16a4', 'mw2-m4a1', 'mw2-scar-h', 'mw2-tar-21']],
+          ['mw2-smgs', ['mw2-mini-uzi', 'mw2-mp5k', 'mw2-p90', 'mw2-ump45', 'mw2-vector']],
+          ['mw2-shotguns', ['mw2-aa-12', 'mw2-m1014', 'mw2-spas-12', 'mw2-striker']],
+          ['mw2-lmgs', ['mw2-aug-hbar', 'mw2-l86-lsw', 'mw2-m240', 'mw2-mg4', 'mw2-rpd']],
           ['mw2-sniper-rifles', ['intervention', 'barrett-50cal', 'wa2000', 'm21-ebr']],
-          'mw2-secondaries', 'mw2-misc',
+          ['mw2-secondaries', ['mw2-g18', 'mw2-m93-raffica', 'mw2-pp2000', 'mw2-tmp']],
+          'mw2-misc',
         ]],
         ['world-at-war', [['waw-sniper-rifles', ['waw-kar98k', 'waw-ptrs-41', 'waw-mosin-nagant', 'waw-springfield', 'waw-arisaka']]]],                                        // 2008
         ['cod-4', [                                                                    // 2007

@@ -30,7 +30,7 @@ En kategori lages bare når spillet har minst to produkter i den.
 | BO2 | bo2-assault-rifles, bo2-smgs, bo2-shotguns, bo2-lmgs, bo2-sniper-rifles, bo2-secondaries. Én kolleksjon per våpen under hver type, `bo2-<våpen>` (DSR50, Ballista og SVU-AS bruker de eldre sluggene). AK-47, M14, M1911, Python, Thompson, Browning HP, RPD og Uzi har få pakker og ligger bare i typen |
 | MW3 | mw3-sniper-rifles — 56 |
 | BO1 | bo1-assault-rifles — 8, bo1-sniper-rifles — 26 |
-| MW2 | mw2-assault-rifles — 4, mw2-sniper-rifles — 127, mw2-secondaries — 6, mw2-misc — 3 |
+| MW2 | mw2-assault-rifles, mw2-smgs, mw2-shotguns, mw2-lmgs, mw2-sniper-rifles, mw2-secondaries, mw2-misc. Én kolleksjon per våpen under hver type, `mw2-<våpen>` (Intervention, Barrett 50cal, WA2000 og M21 EBR bruker de eldre sluggene). Våpen uten camoer (.44 Magnum, Desert Eagle, M9, USP .45, Model 1887, Ranger, AT4, Javelin, Stinger, Thumper og Riot Shield) har bare én pakke hver og ligger bare i typen |
 | WaW | waw-sniper-rifles — 10 |
 | CoD 4 | cod4-sniper-rifles — 28 (m40a3 — 14, r700 — 8) |
 | Zombies | blundergat («Wonder Weapons») — 12, med ray-gun, thundergun og wunderwaffe under |
